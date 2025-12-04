@@ -1,0 +1,36 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif; }
+body { background:#fdfdfd; color:#222; line-height:1.6; }
+a { color:#0077ff; text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+/* Container */
+.resume-container { max-width:800px; margin:40px auto; padding:20px; background:#fff; box-shadow:0 4px 15px rgba(0,0,0,0.05); border-radius:10px; }
+
+/* Header */
+.resume-header { text-align:center; margin-bottom:40px; }
+.resume-header h1 { font-size:2.5rem; margin-bottom:5px; }
+.resume-header h2 { font-size:1.2rem; color:#555; margin-bottom:15px; }
+.contact-info span { display:inline-block; margin:5px 10px; font-size:0.9rem; color:#555; }
+.contact-info i { margin-right:5px; }
+
+/* Sections */
+.resume-section { margin-bottom:30px; }
+.resume-section h3 { font-size:1.3rem; margin-bottom:15px; color:#0077ff; border-bottom:1px solid #eee; padding-bottom:5px; }
+.resume-section p { margin-bottom:10px; }
+.experience-item { margin-bottom:15px; }
+.experience-item h4 { font-size:1.1rem; margin-bottom:3px; }
+.experience-item span { font-size:0.9rem; color:#555; display:block; margin-bottom:5px; }
+
+/* Skills */
+.skills-list { list-style:none; padding-left:0; }
+.skills-list li { margin-bottom:8px; }
+.skills-list li::before { content:"\2022"; color:#0077ff; display:inline-block; width:1em; }
+
+/* Projects */
+.projects-list { list-style:none; padding-left:0; }
+.projects-list li { margin-bottom:8px; }
+.projects-list li::before { content:"\2022"; color:#0077ff; display:inline-block; width:1em; }
+
+/* Footer */
+footer { text-align:center; padding:20px 0; color:#555; font-size:0.9rem; border-top:1px solid #eee; }
